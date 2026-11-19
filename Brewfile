@@ -34,6 +34,8 @@ brew 'wget'
 brew 'zsh'
 brew 'zoxide'
 brew 'k9s'
+brew 'gh'
+brew 'glab'
 
 cask 'aerospace'
 cask 'bitwarden'
