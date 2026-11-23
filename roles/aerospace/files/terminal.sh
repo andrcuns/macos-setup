@@ -8,7 +8,7 @@ WIN_FILTER='.[] | select(."app-name"=="'"$APP"'" and ."window-title"=="'"$TITLE"
 
 MONITOR=$(aerospace list-monitors --focused --json | jq -r '.[0]."monitor-name"')
 WIN_ID=$(aerospace list-windows --all --json | jq -r "$WIN_FILTER | .\"window-id\"")
-FOCUSED_ID=$(aerospace list-windows --focused --json | jq -r '.[0]."window-id"')
+FOCUSED_ID=$(aerospace list-windows --focused --json | jq -r '.[0]."window-id" // empty') || FOCUSED_ID=
 
 if [ -z "$WIN_ID" ]; then
   kitty --title="$TITLE" -d "$HOME" --single-instance &
