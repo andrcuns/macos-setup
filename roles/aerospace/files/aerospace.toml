@@ -153,8 +153,8 @@ alt-shift-tab = 'workspace-back-and-forth'
 # See: https://nikitabobko.github.io/AeroSpace/commands#mode
 alt-shift-semicolon = 'mode service'
 
-# Global floating terminal window
-ctrl-enter = 'exec-and-forget ~/.hammerspoon/terminal.sh'
+# Kitty Quick Access terminal
+ctrl-enter = 'exec-and-forget kitten quick-access-terminal'
 
 # Close current window
 alt-w = 'close --quit-if-last-window'
@@ -189,9 +189,3 @@ alt-shift-h = ['join-with left', 'mode main']
 alt-shift-j = ['join-with down', 'mode main']
 alt-shift-k = ['join-with up', 'mode main']
 alt-shift-l = ['join-with right', 'mode main']
-
-# Pop up terminal
-[[on-window-detected]]
-if.app-name-regex-substring = "kitty"
-if.window-title-regex-substring = "floating-terminal"
-run = "layout floating"

@@ -16,4 +16,4 @@ This setup is using tiling window management via [aerospace](https://github.com/
 
 ### terminal
 
-Custom automation script [terminal.sh](roles/terminal/files/terminal.sh) is used to open pop-up [kitty](https://sw.kovidgoyal.net/kitty/) terminal window using global ctrl+enter keyboard shortcut. When not in use, terminal window is hidden to a dedicated `Z` workspace.
+Press `Ctrl+Enter` to toggle [Kitty Quick Access](https://sw.kovidgoyal.net/kitty/kittens/quick-access-terminal/).
