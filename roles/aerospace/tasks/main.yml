@@ -1,6 +1,0 @@
----
-- name: Create aerospace configuration file
-  copy:
-    src: aerospace.toml
-    dest: "{{ user.home }}/.aerospace.toml"
-    backup: yes

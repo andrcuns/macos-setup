@@ -4,13 +4,9 @@
   roles:
     # Shell
     - { role: zshell, tags: zshell }
-    - { role: terminal, tags: terminal }
 
     # Tools
     - { role: mise, tags: mise }
 
     # Editors
     - { role: neovim, tags: neovim }
-
-    # Window management
-    - { role: aerospace, tags: aerospace }

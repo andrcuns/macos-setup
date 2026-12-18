@@ -21,7 +21,6 @@ success "done!"
 
 log "Trusting taps"
 brew trust buo/cask-upgrade
-brew trust nikitabobko/tap
 brew trust docker/tap
 
 log "Installing dependencies from Brewfile..."
@@ -37,11 +36,6 @@ if [ -n "$dotfiles_repo" ]; then
   echo ""
   chezmoi init "$dotfiles_repo" --apply ${dotfiles_branch:+--branch "$dotfiles_branch"}
   success "done!"
-fi
-
-log "Enabling AeroSpace"
-if ! aerospace enable on; then
-  echo "Please open AeroSpace via Spotlight and allow Accessibility access in System Preferences!"
 fi
 
 success "setup finished!"
