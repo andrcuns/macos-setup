@@ -4,6 +4,3 @@ export PATH="$PATH:/Users/andrejs/.docker/bin"
 
 # Load homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
-
-# Use bitwarden as ssh agent
-export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
